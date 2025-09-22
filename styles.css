@@ -110,6 +110,10 @@ body {
 .product-card button:hover {
   background-color: #0056b3;
 }
+.about-us {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
 
 /* Footer */
 .site-footer {
